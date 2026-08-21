@@ -1,0 +1,4 @@
+1787356657s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/subject_epoch_data/n_pre_switch/6?versionId=UlAgWIKCwSRZkoN6gZDD4h6RyucVdz2U
+1787356657s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fsubject_epoch_data%2Fn_pre_switch%2F6&download=true
+1787356683s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/subject_epoch_data/trials_to_next_switch_rl/6?versionId=g6s0oBTVYtXGt2aX.DLRTPjyzgvP.Viw
+1787356683s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fsubject_epoch_data%2Ftrials_to_next_switch_rl%2F6&download=true

@@ -1,0 +1,10 @@
+1787356619s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/general/extracellular_ephys/electrodes/filtering/.zarray?versionId=Taja3wE9gRzXLRpFYYSTLVAAVgQ5xODK
+1787356619s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=general%2Fextracellular_ephys%2Felectrodes%2Ffiltering%2F.zarray&download=true
+1787356619s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/general/extracellular_ephys/electrodes/group_name/.zarray?versionId=TpkBVoXsB_zelsgK1OpKDVNGMPY1Ej0T
+1787356619s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=general%2Fextracellular_ephys%2Felectrodes%2Fgroup_name%2F.zarray&download=true
+1787356619s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/general/extracellular_ephys/electrodes/location/.zarray?versionId=eWI2ccdbu1HTY3ArTlb2Ze5Nyg6Tv5Qr
+1787356619s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=general%2Fextracellular_ephys%2Felectrodes%2Flocation%2F.zarray&download=true
+1787356630s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/events_per_epoch_df/interval_list_name/.zarray?versionId=XDRWpYPVSR33m2r1YPnI6.626ppEyHa8
+1787356630s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fevents_per_epoch_df%2Finterval_list_name%2F.zarray&download=true
+1787356630s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/events_per_epoch_df/nwb_file_name/.zarray?versionId=1d7QZgTzFp4u9Uhmd.Ty3haY0Zp72UKY
+1787356630s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fevents_per_epoch_df%2Fnwb_file_name%2F.zarray&download=true

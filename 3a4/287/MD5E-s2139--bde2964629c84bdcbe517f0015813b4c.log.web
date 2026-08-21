@@ -1,0 +1,4 @@
+1787356664s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/subject_epoch_data/reward_entropy_current_leaf/5?versionId=S.QVxOhGOHEhscRc106P5_25uO5XK6zc
+1787356664s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fsubject_epoch_data%2Freward_entropy_current_leaf%2F5&download=true
+1787356666s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/subject_epoch_data/reward_entropy_pair_prev_leaf/5?versionId=Da_ncjYyUKcHhA0vcaTkFSkB3a2uwtvR
+1787356666s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fsubject_epoch_data%2Freward_entropy_pair_prev_leaf%2F5&download=true

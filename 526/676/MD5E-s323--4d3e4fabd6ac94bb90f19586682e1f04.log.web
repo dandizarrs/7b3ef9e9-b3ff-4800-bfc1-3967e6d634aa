@@ -1,0 +1,8 @@
+1787356623s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/acausal_results_summary/ahead_or_not/.zarray?versionId=JTnAPzcXIIdnt8W0guHWmRDSTs7Jcvh1
+1787356623s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Facausal_results_summary%2Fahead_or_not%2F.zarray&download=true
+1787356627s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/acausal_results_summary/nonlocal_ahead/.zarray?versionId=pmU4hVi0wXfQKkQYViaK2oRcoeLPF5yf
+1787356627s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Facausal_results_summary%2Fnonlocal_ahead%2F.zarray&download=true
+1787356627s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/acausal_results_summary/nonlocal_behind/.zarray?versionId=e8Ca2w34mHIQig0C89ggktwb4Qv4y4g0
+1787356627s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Facausal_results_summary%2Fnonlocal_behind%2F.zarray&download=true
+1787356627s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/acausal_results_summary/nonlocal_by_segment/.zarray?versionId=9AhPn9_Hy15VSoOoS.jCi2281L6MOPNE
+1787356627s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Facausal_results_summary%2Fnonlocal_by_segment%2F.zarray&download=true

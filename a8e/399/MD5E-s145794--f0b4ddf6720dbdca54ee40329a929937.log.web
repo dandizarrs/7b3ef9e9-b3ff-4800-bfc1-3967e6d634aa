@@ -1,0 +1,4 @@
+1787356622s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/acausal_results_summary/actual_2d_y_projected_position/4?versionId=DJGOWGQCWKXcvQ7Yqp9ZXuPri0i2bNz3
+1787356622s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Facausal_results_summary%2Factual_2d_y_projected_position%2F4&download=true
+1787356632s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/linear_position_df/projected_y_position/4?versionId=9IhPsrn04o26vTaTS1rIgvDGLU.2KnX4
+1787356632s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Flinear_position_df%2Fprojected_y_position%2F4&download=true

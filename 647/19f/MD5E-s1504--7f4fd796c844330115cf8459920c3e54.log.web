@@ -1,0 +1,4 @@
+1787356630s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/events_per_epoch_df/event_stop_t/0?versionId=Jd4rB4X6KBMfC16m42MV0lKaJyxRYGXJ
+1787356630s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fevents_per_epoch_df%2Fevent_stop_t%2F0&download=true
+1787356630s 1 https://dandiarchive.s3.amazonaws.com/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/scratch/events_per_epoch_df/event_stop_t_manual/0?versionId=lM0lgLh5PsuO0yXwt3W7LyXZ1FqQPHgR
+1787356630s 1 https://api.dandiarchive.org/api/zarr/7b3ef9e9-b3ff-4800-bfc1-3967e6d634aa/files?prefix=scratch%2Fevents_per_epoch_df%2Fevent_stop_t_manual%2F0&download=true
